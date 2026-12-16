@@ -3,7 +3,7 @@ fastapi==0.109.2
 uvicorn==0.27.1
 pydantic==2.6.1
 pydantic-settings==2.1.0
-python-dotenv==1.0.1
+python-dotenv==1.2.2
 structlog==24.1.0
 
 # Serverless adapter
@@ -18,7 +18,7 @@ httpx>=0.24.0,<0.26.0
 openai==1.12.0
 
 # Utilities
-python-multipart==0.0.9
+python-multipart==0.0.31
 email-validator==2.1.0
 tiktoken==0.6.0
 tenacity==8.2.3
